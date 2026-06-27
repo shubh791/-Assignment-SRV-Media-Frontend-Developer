@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premier Schools Exhibition — Discover Gurugram's Top 30+ Schools all in one place. 2-3 August 2025, Apparel House, Sec 44, Gurugram.">
+  <title>Premier Schools Exhibition — Discover Gurugram's Top 30+ Schools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <a class="logo" href="#" aria-label="Premier Schools Exhibition home">
+      <img src="assets/icons/logo.svg" alt="Premier Schools Exhibition">
+    </a>
+    <button class="btn-split" type="button" id="registerBtn" aria-pressed="false" aria-label="Register Now">
+      <span class="btn-split__icon" aria-hidden="true"><span class="btn-split__arrow">&rarr;</span></span>
+      <span class="btn-split__label">REGISTER NOW</span>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__inner">
+        <div class="hero__intro">
+          <h1 class="hero__title">
+            <span class="hero__title-1">Discover Gurugram&rsquo;s</span>
+            <span class="hero__title-2">Top 30+ Schools</span>
+            <span class="hero__title-3">ALL IN ONE PLACE</span>
+          </h1>
+          <div class="event-badge">
+            <div class="event-badge__col">
+              <strong>Apparel House,</strong>
+              <span>Sec 44, Gurugram</span>
+            </div>
+            <span class="event-badge__divider" aria-hidden="true"></span>
+            <div class="event-badge__col">
+              <strong>2-3 August 2025</strong>
+              <span>Sat-Sun | 10AM - 6PM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__slider">
+          <div class="hero__gallery" role="group" aria-roledescription="carousel" aria-label="Exhibition gallery" id="heroGallery">
+            <figure class="hero__cell"><img src="assets/images/student-reading.png" alt="Student reading a book"></figure>
+            <figure class="hero__cell"><img src="assets/images/students-walking.png" alt="Students walking to school"></figure>
+            <figure class="hero__cell"><img src="assets/images/boy-football.png" alt="Boy playing football"></figure>
+            <figure class="hero__cell"><img src="assets/images/smiling-student.png" alt="Smiling young student"></figure>
+            <figure class="hero__cell"><img src="assets/images/cheerful-student.png" alt="Cheerful student"></figure>
+            <figure class="hero__cell"><img src="assets/images/girl-golf.png" alt="Girl playing golf"></figure>
+          </div>
+          <div class="hero__controls">
+            <button class="hero__nav" type="button" id="heroPrev" aria-label="Previous photos">&larr;</button>
+            <button class="hero__nav" type="button" id="heroNext" aria-label="Next photos">&rarr;</button>
+          </div>
+          <p class="visually-hidden" aria-live="polite" id="heroStatus"></p>
+        </div>
+
+        <div class="hero__form-wrap" id="enquire">
+          <form class="enquire" aria-label="Enquire Now" novalidate>
+            <h2 class="enquire__title">Enquire Now</h2>
+            <label class="enquire__field">
+              <span class="visually-hidden">Parent&rsquo;s Name</span>
+              <input type="text" name="parent" placeholder="Parent&rsquo;s Name" autocomplete="name">
+            </label>
+            <label class="enquire__field">
+              <span class="visually-hidden">Phone number</span>
+              <input type="tel" name="phone" placeholder="Phone number" autocomplete="tel">
+            </label>
+            <label class="enquire__field">
+              <span class="visually-hidden">Which grade are you looking for?</span>
+              <textarea name="grade" rows="3" placeholder="Which grade are you looking for?"></textarea>
+            </label>
+            <button class="btn-split btn-split--solid" type="submit" id="submitBtn">
+              <span class="btn-split__icon" aria-hidden="true"><span class="btn-split__arrow">&rarr;</span></span>
+              <span class="btn-split__label">SUBMIT</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Key statistics">
+      <ul class="stats__list">
+        <li class="stat">
+          <span class="stat__laurel stat__laurel--l" aria-hidden="true"></span>
+          <span class="stat__text"><span>Trusted by</span><strong>1 Million+</strong><span>Parents</span></span>
+          <span class="stat__laurel stat__laurel--r" aria-hidden="true"></span>
+        </li>
+        <li class="stat">
+          <span class="stat__laurel stat__laurel--l" aria-hidden="true"></span>
+          <span class="stat__text"><strong>22+</strong><strong>Years</strong><span>of Legacy</span></span>
+          <span class="stat__laurel stat__laurel--r" aria-hidden="true"></span>
+        </li>
+        <li class="stat">
+          <span class="stat__laurel stat__laurel--l" aria-hidden="true"></span>
+          <span class="stat__text"><strong>500+</strong><span>Participating</span><span>Schools</span></span>
+          <span class="stat__laurel stat__laurel--r" aria-hidden="true"></span>
+        </li>
+        <li class="stat">
+          <span class="stat__laurel stat__laurel--l" aria-hidden="true"></span>
+          <span class="stat__text"><strong>17 Cities</strong><span>Across the</span><span>Globe</span></span>
+          <span class="stat__laurel stat__laurel--r" aria-hidden="true"></span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ PARTICIPATING SCHOOLS ============ -->
+    <section class="schools" aria-label="Participating schools">
+      <h2 class="schools__title">Participating Schools</h2>
+      <div class="marquee">
+        <ul class="marquee__track marquee__track--left" id="marqueeRow1" aria-label="Participating schools, row one"></ul>
+      </div>
+      <div class="marquee">
+        <ul class="marquee__track marquee__track--right" id="marqueeRow2" aria-label="Participating schools, row two"></ul>
+      </div>
+    </section>
+
+    <!-- ============ CHOOSE THE SCHOOL ============ -->
+    <section class="choose" aria-label="Choose the school that fits you best">
+      <h2 class="choose__title">Choose the School That Fits You Best</h2>
+      <div class="choose__viewport" id="chooseViewport">
+        <div class="choose__grid" id="chooseGrid">
+          <article class="choose-card">
+            <img src="assets/images/preschool-kids.png" alt="Pre-school early learning" loading="lazy">
+            <div class="choose-card__overlay"></div>
+            <div class="choose-card__body">
+              <h3 class="choose-card__title">Pre-Schools &amp; Early Learning Centres</h3>
+              <p class="choose-card__desc">Nurturing foundational skills for toddlers and pre-primary children.</p>
+            </div>
+          </article>
+          <article class="choose-card">
+            <img src="assets/images/cbse-day-school.png" alt="K-12 CBSE day school" loading="lazy">
+            <div class="choose-card__overlay"></div>
+            <div class="choose-card__body">
+              <h3 class="choose-card__title">K&ndash;12 CBSE Day Schools</h3>
+              <p class="choose-card__desc">Reputed schools offering complete schooling from Kindergarten to Grade 12.</p>
+            </div>
+          </article>
+          <article class="choose-card">
+            <img src="assets/images/heritage-new-age.png" alt="Heritage to new-age schools" loading="lazy">
+            <div class="choose-card__overlay"></div>
+            <div class="choose-card__body">
+              <h3 class="choose-card__title">Heritage to New-Age Schools</h3>
+              <p class="choose-card__desc">Time-tested schools to innovative pedagogy, tech enabled, future-ready schools</p>
+            </div>
+          </article>
+          <article class="choose-card">
+            <img src="assets/images/international-curriculum.png" alt="International curriculum schools" loading="lazy">
+            <div class="choose-card__overlay"></div>
+            <div class="choose-card__body">
+              <h3 class="choose-card__title">International Curriculum Schools</h3>
+              <p class="choose-card__desc">Offering IB, Cambridge, Finnish and other global curricula with a global learning environment.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="dots" id="chooseDots" aria-label="Choose the school slider pagination"></div>
+    </section>
+
+    <!-- ============ PRE-SCHEDULE ============ -->
+    <section class="preschedule" aria-label="Pre-schedule your appointments">
+      <div class="preschedule__text">
+        <p class="preschedule__eyebrow">Exciting Opportunities for Parents!</p>
+        <h2 class="preschedule__title">Pre-schedule Your<br>School Appointments</h2>
+        <p class="preschedule__sub">To Avoid Rush</p>
+        <a class="btn-split" href="#enquire">
+          <span class="btn-split__icon" aria-hidden="true"><span class="btn-split__arrow">&rarr;</span></span>
+          <span class="btn-split__label">PRE-SCHEDULE NOW</span>
+        </a>
+      </div>
+      <div class="preschedule__media" role="img" aria-label="Parents consulting with schools at the exhibition">
+        <img src="assets/images/parents-consulting.png" alt="">
+      </div>
+    </section>
+
+    <!-- ============ MUST-VISIT SLIDER ============ -->
+    <section class="mustvisit" aria-label="What makes this exhibition a must-visit">
+      <h2 class="mustvisit__title">What Makes This Exhibition a Must-Visit</h2>
+      <div class="mustvisit__viewport" id="mvViewport" role="region" aria-roledescription="carousel" aria-label="Exhibition highlights">
+        <ul class="mustvisit__track" id="mvTrack" aria-label="Exhibition highlights">
+          <li class="visit-card" role="group" aria-roledescription="slide" aria-label="1 of 5">
+            <span class="visit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </span>
+            <h3 class="visit-card__title">Interact Directly with School Heads</h3>
+            <p class="visit-card__desc">Get answers straight from the experts</p>
+          </li>
+          <li class="visit-card" role="group" aria-roledescription="slide" aria-label="2 of 5">
+            <span class="visit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h9l5 5v13H5z"/><path d="M14 3v5h5"/><path d="M8 13h6M8 17h4"/></svg>
+            </span>
+            <h3 class="visit-card__title">Compare Curriculum &amp; Pedagogy</h3>
+            <p class="visit-card__desc">Understand the differences between CBSE, ICSE, IB, Cambridge, Finnish &amp; more</p>
+          </li>
+          <li class="visit-card" role="group" aria-roledescription="slide" aria-label="3 of 5">
+            <span class="visit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.2"/><circle cx="16" cy="16" r="2.2"/><path d="M18 6 6 18"/></svg>
+            </span>
+            <h3 class="visit-card__title">Get Exclusive Fee Structures &amp; Offers</h3>
+            <p class="visit-card__desc">Access transparent information and avail offers</p>
+          </li>
+          <li class="visit-card" role="group" aria-roledescription="slide" aria-label="4 of 5">
+            <span class="visit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H4z"/><path d="M8 12l3-3 2 2 3-4"/><path d="M12 16v4M8 20h8"/></svg>
+            </span>
+            <h3 class="visit-card__title">Explore Schools Offerings</h3>
+            <p class="visit-card__desc">Preview infrastructure, co-curricular, teaching methodology and culture</p>
+          </li>
+          <li class="visit-card" role="group" aria-roledescription="slide" aria-label="5 of 5">
+            <span class="visit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 11l2 2 4-4"/></svg>
+            </span>
+            <h3 class="visit-card__title">On-the-spot Counselling</h3>
+            <p class="visit-card__desc">Save time with application and admission guidance</p>
+          </li>
+        </ul>
+        <p class="visually-hidden" aria-live="polite" id="mvStatus"></p>
+      </div>
+    </section>
+
+    <div class="mv-nav">
+      <button class="mv-nav__btn" type="button" id="mvPrev" aria-label="Previous highlight">&larr;</button>
+      <button class="mv-nav__btn mv-nav__btn--solid" type="button" id="mvNext" aria-label="Next highlight">&rarr;</button>
+    </div>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="footer__inner">
+      <div class="footer__logo logo" aria-label="Premier Schools Exhibition">
+        <img src="assets/icons/logo.svg" alt="Premier Schools Exhibition">
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Corporate Office:</h3>
+        <p>Suite B-5, Ballygunge Park Tower,<br>67B Ballygunge Circular Road,<br>Kolkata - 700019</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Ahmedabad Office:</h3>
+        <p>12/AA, Swastik Chambers, Near CU<br>Shah College, Ashram Road,<br>Ahmedabad - 380009</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Call us on</h3>
+        <p><a href="tel:9674805912">9674805912</a><br><a href="tel:9674585012">9674585012</a></p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Follow us on</h3>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V11H8v3h2.5v6h3v-6H16l.5-3h-3V9.5c0-.3.2-.5.5-.5z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5 3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__copy">Copyright &copy; 2025 | All rights reserved.&nbsp;&nbsp;Premier Schools Exhibition</p>
+  </footer>
+
+  <!-- ============ SCRIPTS (modular components) ============ -->
+  <script src="js/components/helpers.js"></script>
+  <script src="js/components/register-button.js"></script>
+  <script src="js/components/sticky-header.js"></script>
+  <script src="js/components/marquee.js"></script>
+  <script src="js/components/hero-slider.js"></script>
+  <script src="js/components/choose-slider.js"></script>
+  <script src="js/components/mustvisit-slider.js"></script>
+  <script src="js/components/enquire-form.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

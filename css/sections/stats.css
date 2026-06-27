@@ -1,0 +1,16 @@
+/* =========================================================
+   SECTION — Stats (trusted by / years / schools / cities)
+   ========================================================= */
+.stats{background:#fff;padding:clamp(34px,5vw,58px) clamp(16px,4vw,56px) clamp(20px,3vw,30px);}
+.stats__list{max-width:1100px;margin:0 auto;list-style:none;padding:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:30px;}
+.stat{flex:1 1 200px;display:flex;align-items:center;justify-content:center;gap:8px;}
+.stat__text{text-align:center;line-height:1.18;}
+.stat__text strong,.stat__text span{display:block;font-size:clamp(15px,1.5vw,18px);color:var(--navy-2);}
+.stat__text strong{font-weight:700;}
+.stat__text span{font-weight:400;}
+.stat__laurel{
+  width:40px;height:84px;flex:0 0 auto;
+  background-repeat:no-repeat;background-position:center;background-size:contain;
+  background-image:url("../../assets/icons/laurel.svg");
+}
+.stat__laurel--r{transform:scaleX(-1);}

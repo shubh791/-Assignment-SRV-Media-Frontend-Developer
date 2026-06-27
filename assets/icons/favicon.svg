@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e4daa"/>
+      <stop offset="100%" stop-color="#0d1f57"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="32" height="32" rx="8" fill="url(#bg)"/>
+  <!-- Gold inset border -->
+  <rect x="2" y="2" width="28" height="28" rx="6" fill="none" stroke="#e3b765" stroke-width="1.4"/>
+  <!-- Mortarboard diamond (cap top) -->
+  <polygon points="16,7.5 25,12.5 16,17.5 7,12.5" fill="#e3b765"/>
+  <!-- Cap body -->
+  <rect x="13" y="14" width="6" height="5" rx="1.2" fill="#c8972a"/>
+  <!-- Tassel cord -->
+  <line x1="25" y1="12.5" x2="25" y2="18.5" stroke="#e3b765" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Tassel end -->
+  <circle cx="25" cy="20" r="1.8" fill="#e3b765"/>
+</svg>

@@ -1,0 +1,53 @@
+/* =========================================================
+   SECTION — Hero (intro + gallery collage + enquire form)
+   ========================================================= */
+.hero{
+  background:linear-gradient(118deg,#150c3c 0%,#27184f 42%,#4a2780 78%,#5a3192 100%);
+  color:#fff;padding:clamp(24px,4vw,40px) clamp(16px,4vw,56px) clamp(40px,5vw,64px);
+}
+.hero__inner{max-width:var(--maxw);margin:0 auto;display:flex;align-items:flex-start;gap:clamp(20px,3vw,44px);}
+
+/* --- intro column --- */
+.hero__intro{width:32%;padding-top:30px;}
+.hero__title-1{display:block;font-size:clamp(26px,3.4vw,40px);color:var(--gold-light);font-weight:600;}
+.hero__title-2{display:block;font-size:clamp(34px,4.6vw,54px);color:var(--gold-light);font-weight:700;}
+.hero__title-3{display:block;font-size:clamp(15px,1.6vw,19px);color:#e9dcff;font-weight:600;letter-spacing:3px;margin-top:6px;}
+
+.event-badge{
+  margin-top:30px;display:inline-flex;align-items:stretch;
+  background:linear-gradient(180deg,#f4ddab,#e2b667);border-radius:18px;
+  padding:14px 22px;color:#2a1a4d;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.event-badge__col{display:flex;flex-direction:column;justify-content:center;}
+.event-badge__col:first-child{padding-right:18px;}
+.event-badge__col:last-child{padding-left:18px;}
+.event-badge__col strong{font-size:clamp(15px,1.7vw,19px);font-weight:700;}
+.event-badge__col span{font-size:clamp(11px,1.2vw,13px);font-weight:500;}
+.event-badge__divider{width:2px;background:rgba(42,26,77,.35);margin:2px 0;}
+
+/* --- gallery collage (dual-axis slider) --- */
+.hero__slider{width:40%;}
+.hero__gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,16px);}
+.hero__cell{margin:0;height:clamp(150px,17vw,232px);border-radius:130px;overflow:hidden;box-shadow:0 10px 26px rgba(0,0,0,.3);background:#e6d9f4;}
+.hero__cell img{width:100%;height:100%;object-fit:cover;will-change:transform,opacity;}
+.hero__controls{display:flex;justify-content:flex-end;gap:10px;margin-top:14px;}
+.hero__nav{width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s ease;}
+.hero__nav:hover{background:rgba(255,255,255,.28);}
+
+/* --- enquire form --- */
+.hero__form-wrap{width:28%;}
+.enquire{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:22px 22px 26px;
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+}
+.enquire__title{font-size:clamp(18px,2vw,23px);font-weight:600;color:#fff;margin-bottom:16px;}
+.enquire__field{display:block;}
+.enquire input,.enquire textarea{
+  width:100%;margin-bottom:12px;background:rgba(0,0,0,.22);
+  border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:13px 14px;
+  color:#fff;font:500 14px 'Poppins';
+}
+.enquire textarea{resize:vertical;margin-bottom:18px;}
+.enquire ::placeholder{color:rgba(255,255,255,.55);}
+.btn-split--solid{box-shadow:0 6px 16px rgba(0,0,0,.25);}

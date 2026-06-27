@@ -1,0 +1,22 @@
+/* =========================================================
+   SECTION — Must-Visit (highlight slider) + nav buttons
+   ========================================================= */
+.mustvisit{
+  background:linear-gradient(150deg,#3a2168,#5a3192);color:#fff;
+  padding:clamp(40px,5vw,60px) clamp(16px,4vw,56px) clamp(80px,9vw,120px);
+  border-bottom-left-radius:50% 70px;border-bottom-right-radius:50% 70px;
+}
+.mustvisit__title{text-align:center;font-size:clamp(22px,3vw,34px);font-weight:700;margin-bottom:34px;}
+.mustvisit__viewport{max-width:1180px;margin:0 auto;overflow:hidden;}
+.mustvisit__track{list-style:none;margin:0;padding:0;display:flex;gap:24px;transition:transform .5s cubic-bezier(.4,0,.2,1);}
+
+.visit-card{flex:0 0 300px;background:linear-gradient(180deg,#efe6fb,#e7d8f7);color:var(--purple-mid);border-radius:14px;padding:26px 22px;min-height:230px;}
+.visit-card__icon{width:46px;height:46px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:#6a3fa0;}
+.visit-card__icon svg{width:34px;height:34px;}
+.visit-card__title{font-size:16px;font-weight:700;line-height:1.25;margin-bottom:10px;}
+.visit-card__desc{font-size:13px;line-height:1.5;color:#5a4a78;}
+
+.mv-nav{background:#fff;display:flex;align-items:center;justify-content:center;gap:18px;padding:22px 0 30px;}
+.mv-nav__btn{width:46px;height:46px;border-radius:50%;border:1.5px solid #c9c2dd;background:#fff;color:var(--purple-mid);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+.mv-nav__btn--solid{border:none;box-shadow:0 6px 16px rgba(58,33,104,.22);}
+.mv-nav__btn:disabled{opacity:.4;cursor:default;}

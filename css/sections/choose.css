@@ -1,0 +1,16 @@
+/* =========================================================
+   SECTION — Choose the School (4 cards → mobile slider)
+   ========================================================= */
+.choose{background:#fff;padding:clamp(20px,3vw,34px) clamp(16px,4vw,56px) clamp(44px,5vw,64px);}
+.choose__title{text-align:center;font-size:clamp(24px,3.2vw,38px);font-weight:700;color:var(--navy-2);margin-bottom:34px;}
+.choose__viewport{max-width:1180px;margin:0 auto;overflow:hidden;}
+.choose__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+
+/* Fluid card height + centered-position cover image so it scales
+   cleanly across desktop, tablet and the mobile slider */
+.choose-card{position:relative;height:clamp(260px,32vw,340px);border-radius:14px;overflow:hidden;box-shadow:0 10px 26px rgba(27,31,92,.16);background:#f5f0e8;margin:0;}
+.choose-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center center;}
+.choose-card__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,44,0) 38%,rgba(20,12,44,.82) 100%);}
+.choose-card__body{position:absolute;left:0;right:0;bottom:0;padding:18px;color:#fff;}
+.choose-card__title{font-size:15px;font-weight:600;margin-bottom:6px;}
+.choose-card__desc{font-size:12.5px;line-height:1.4;color:#e8e2f3;}

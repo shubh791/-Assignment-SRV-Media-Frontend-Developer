@@ -1,0 +1,44 @@
+/* =========================================================
+   RESPONSIVE — all breakpoints + reduced motion
+   ========================================================= */
+
+/* >=1024: 4-col choose grid collapses to 2 */
+@media (max-width:1024px){
+  .choose__grid{grid-template-columns:repeat(2,1fr);}
+}
+
+/* tablet: hero + preschedule stack */
+@media (max-width:940px){
+  .hero__inner{flex-direction:column;}
+  .hero__intro,.hero__form-wrap{width:100%;}
+  .hero__slider{width:100%;order:3;}
+  .preschedule{flex-direction:column;}
+  .preschedule__text,.preschedule__media{width:100%;}
+  .preschedule__media{height:300px;clip-path:none;}
+}
+
+/* mobile: choose becomes a swipeable slider w/ dots */
+@media (max-width:720px){
+  .choose__viewport{overflow:hidden;}
+  .choose__grid{display:flex;grid-template-columns:none;gap:0;transition:transform .45s ease;}
+  .choose-card{flex:0 0 100%;height:clamp(320px,85vw,420px);}
+  .dots{display:flex;}
+  .visit-card{flex-basis:82%;}
+}
+
+/* small phones */
+@media (max-width:560px){
+  .stats__list{gap:18px;}
+  .stat{flex-basis:45%;}
+  .hero__cell{height:150px;border-radius:90px;}
+  .footer__inner{gap:24px;}
+}
+@media (max-width:400px){
+  .stat{flex-basis:100%;}
+}
+
+/* accessibility: honor reduced motion */
+@media (prefers-reduced-motion:reduce){
+  .marquee__track{animation:none!important;}
+  *{scroll-behavior:auto!important;transition-duration:.001ms!important;}
+}

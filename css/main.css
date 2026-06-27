@@ -1,0 +1,17 @@
+/* =========================================================
+   Premier Schools Exhibition — CSS entry point
+   Imports all partials. Order matters: base → components → sections → responsive
+   ========================================================= */
+@import url("base.css");
+@import url("components.css");
+
+@import url("sections/header.css");
+@import url("sections/hero.css");
+@import url("sections/stats.css");
+@import url("sections/schools.css");
+@import url("sections/choose.css");
+@import url("sections/preschedule.css");
+@import url("sections/mustvisit.css");
+@import url("sections/footer.css");
+
+@import url("responsive.css");
